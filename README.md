@@ -1,16 +1,28 @@
-## Hi there 👋
+## Ziad Kandil
 
-<!--
-**ziad-kandil/ziad-kandil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science engineering student at E-JUST in Alexandria, Egypt. I work on AI and machine learning, biomedical signal processing, and full-stack web development.
 
-Here are some ideas to get you started:
+### What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**AI and biomedical systems.** An end-to-end ECG acquisition and diagnostic system: analog signal conditioning, digital filtering and DSP (baseline wander removal, QRS and R-peak detection), feature extraction, and a machine learning classifier that reaches over 90% diagnostic accuracy. Python, C++ and MATLAB.
+
+**Embedded and IoT.** A smart solar power monitor on ESP32 with current sensing, ADC calibration, live diagnostics and the OpenWeather API. C++ and Arduino.
+
+**Web.** Full-stack products: React, JavaScript, HTML and CSS on the front end; Node.js, Laravel and PHP on the server; Shopify and WordPress for stores.
+
+### Projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| ECG acquisition and diagnostic system | Hardware front end, DSP filtering, QRS detection and an ML classifier at 90%+ accuracy | Python, MATLAB, C++ |
+| Smart solar power monitor | ESP32 monitoring and diagnostics with live weather data | C++, Arduino |
+| D.V.YOU | Shopify storefront, set up and designed from scratch | Liquid, Shopify |
+| SLUBIE | Website for a modeling agency and creative production studio | React, Node.js |
+
+### Toolbox
+
+Python, C++, MATLAB, JavaScript, React, Node.js, Laravel, PHP, WordPress, Shopify, Git, ESP32
+
+### Currently
+
+Third-year computer engineering at E-JUST, preparing for the Huawei HCIA-AI certification.
