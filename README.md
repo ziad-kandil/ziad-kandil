@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/github-banner-ziad.png" alt="Ziad Kandil - AI and Machine Learning, Biomedical Signal Processing, Full-Stack Developer" width="100%" />
+  <img src="assets/banner.png" alt="Ziad Kandil - AI and Machine Learning, Biomedical Signal Processing, Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
