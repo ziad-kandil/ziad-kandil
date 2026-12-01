@@ -25,4 +25,6 @@ Python, C++, MATLAB, JavaScript, React, Node.js, Laravel, PHP, WordPress, Shopif
 
 ### Currently
 
-Third-year computer engineering at E-JUST, preparing for the Huawei HCIA-AI certification.
+Third-year computer engineering at E-JUST. I have passed the Huawei HCIA-AI certification exam.
+
+[LinkedIn](https://www.linkedin.com/in/ziad-kandil-80a7b4375)
