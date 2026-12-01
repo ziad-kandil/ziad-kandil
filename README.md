@@ -17,6 +17,13 @@
 
 Computer science engineering student at E-JUST in Alexandria, Egypt. I work on AI and machine learning, biomedical signal processing, and full-stack web development.
 
+### Projects (public repos)
+
+- [sdss17-stellar-classification](https://github.com/ziad-kandil/sdss17-stellar-classification): classifies Sloan Digital Sky Survey (DR17) objects as galaxy, quasar or star. The tuned LightGBM final model reaches 0.9805 test accuracy (0.9773 Macro-F1) with redshift, with an honest photometry-only row, Optuna tuning, MLflow tracking and a Streamlit app.
+- [online-retail-rfm-segmentation](https://github.com/ziad-kandil/online-retail-rfm-segmentation): customer segmentation on the UCI Online Retail dataset with RFM analysis and K-Means. Four actionable segments derived from the cluster centroids (k = 4, silhouette 0.3371).
+- [wine_quality](https://github.com/ziad-kandil/wine_quality): NTI coursework predicting wine quality from 11 physico-chemical measurements. Gaussian Naive Bayes compared with logistic regression, random forest and gradient boosting on one shared split plus 5-fold cross-validation; the best models reach about 60% test accuracy.
+- [car_price](https://github.com/ziad-kandil/car_price): NTI coursework on used-car price prediction with linear regression and leakage-safe preprocessing (outlier bounds fit on training rows only). Results are not produced yet; the dataset is not in the repo.
+
 ### What I work on
 
 **AI and biomedical systems.** An end-to-end ECG acquisition and diagnostic system: analog signal conditioning, digital filtering and DSP (baseline wander removal, QRS and R-peak detection), feature extraction, and a machine learning classifier that reaches over 90% diagnostic accuracy. Python, C++ and MATLAB.
@@ -25,7 +32,7 @@ Computer science engineering student at E-JUST in Alexandria, Egypt. I work on A
 
 **Web.** Full-stack products: React, JavaScript, HTML and CSS on the front end; Node.js, Laravel and PHP on the server; Shopify and WordPress for stores.
 
-### Projects
+### More projects (no public repo yet)
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -36,7 +43,7 @@ Computer science engineering student at E-JUST in Alexandria, Egypt. I work on A
 
 ### Toolbox
 
-Python, C++, MATLAB, JavaScript, React, Node.js, Laravel, PHP, WordPress, Shopify, Git, ESP32
+Python, C++, MATLAB, JavaScript, React, Node.js, Laravel, PHP, WordPress, Shopify, Git, ESP32, scikit-learn, LightGBM, CatBoost, MLflow, Streamlit, Jupyter
 
 ### Currently
 
